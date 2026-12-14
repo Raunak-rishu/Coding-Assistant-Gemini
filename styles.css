@@ -1,0 +1,67 @@
+/* styles.css - all the look & feel lives here */
+
+.stApp {
+    background: linear-gradient(135deg, #0e0f11, #1a1c1f);
+}
+
+/* ---------- Header ---------- */
+.app-header h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+.app-header .subtitle {
+    color: #9ca3af;
+    font-size: 0.9rem;
+    margin-top: 2px;
+}
+.app-header .badge {
+    display: inline-block;
+    background: #1c1f24;
+    border: 1px solid #2d3139;
+    border-radius: 999px;
+    padding: 1px 10px;
+    margin-right: 6px;
+    font-size: 0.78rem;
+}
+
+/* ---------- Empty state ---------- */
+.empty-state {
+    text-align: center;
+    padding: 48px 0 16px 0;
+    color: #9ca3af;
+}
+.empty-state h2 {
+    color: #e5e7eb;
+    margin-bottom: 4px;
+}
+
+/* ---------- Chat messages ---------- */
+[data-testid="stChatMessage"] {
+    background: #14161a;
+    border-radius: 10px;
+    border-left: 3px solid #2d3139;
+    margin-bottom: 8px;
+}
+
+/* ---------- Sidebar ---------- */
+section[data-testid="stSidebar"] .stButton button {
+    text-align: left;
+    justify-content: flex-start;
+    transition: 0.15s ease;
+}
+.stButton button:hover {
+    transform: translateY(-1px);
+}
+.history-meta {
+    color: #6b7280;
+    font-size: 0.75rem;
+    margin: 4px 0;
+}
+
+/* ---------- Footer ---------- */
+.app-footer {
+    text-align: center;
+    color: #6b7280;
+    font-size: 0.8rem;
+    margin-top: 24px;
+}
